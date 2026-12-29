@@ -1,0 +1,12 @@
+{
+  "identifier": "mousey_float",
+  "name": "Mousey Float",
+  "version": "0.1.0",
+  "author": "workshop",
+  "description": "A small floating, draggable Mousey over the chat. Click her to open the LumiAgent workshop.",
+  "github": "https://github.com/your-name/mousey-float",
+  "homepage": "https://github.com/your-name/mousey-float",
+  "minimum_lumiverse_version": "1.3.0",
+  "entry_frontend": "dist/frontend.js",
+  "permissions": ["ui_panels"]
+}
